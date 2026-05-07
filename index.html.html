@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hello World Transition</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+      transition: background-color 0.6s ease;
+    }
+
+    h1 {
+      color: #333;
+      font-size: 60px;
+      transition: color 0.6s ease, transform 0.4s ease;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #007bff;
+      color: white;
+      transition: background-color 0.4s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background: #0056b3;
+      transform: scale(1.05);
+    }
+
+    .active {
+      background-color: #222;
+    }
+
+    .active h1 {
+      color: #00ff99;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="hello">Hello World</h1>
+  <button onclick="changeColor()">press me</button>
+
+  <script>
+    function changeColor() {
+      document.body.classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>
